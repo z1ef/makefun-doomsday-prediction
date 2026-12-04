@@ -1,0 +1,12 @@
+{
+  "name": "makefun-doomsday-prediction",
+  "version": "1.0.0",
+  "description": "The day the world ends, and the funny reason why — one line, written to entry.txt.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "main.ts",
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
